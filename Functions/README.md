@@ -11,6 +11,9 @@ This folder contains simple C programs that demonstrate the use of user-defined 
 5. Calculate the Sum of Digits
 6. Check Whether a Number is Prime
 7. Calculate the Power of a Number
+8. Find the Greatest Common Divisor (GCD)
+9. Convert Celsius to Fahrenheit
+10. Find the Sum of First N Natural Numbers
 
 ## Concepts Used
 
